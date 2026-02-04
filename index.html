@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine for Aastha</title>
+<style>
+body {
+  background: #0d1117;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 80px;
+}
+
+button {
+  padding: 14px 34px;
+  font-size: 20px;
+  margin: 12px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+#no {
+  background: #444;
+  color: white;
+}
+
+#message {
+  margin-top: 35px;
+  font-size: 24px;
+}
+
+.firework {
+  font-size: 34px;
+  animation: pop 0.8s infinite;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.5); }
+  100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 Aastha 💖<br>Will you be my Valentine?</h1>
+
+<button id="yes" onclick="yesClick()">Yes</button>
+<button id="no" onclick="noClick()">No</button>
+
+<div id="message"></div>
+
+<script>
+function noClick() {
+  document.getElementById("message").innerHTML =
+  "💋💋 Aastha, ‘No’ dabaan ka option hi ni ch 😘";
+}
+
+function yesClick() {
+  document.body.innerHTML = `
+    <h1>🎆🎇 Aastha ne YES bol di 🎇🎆</h1>
+    <div class="firework">🎆 🎇 🎆 🎇 🎆</div>
+
+    <p style="font-size:24px; margin-top:25px; line-height:1.6;">
+      Aastha ❤️<br><br>
+      Tu meri zindagi ki sabse pyaari baani ch.<br>
+      Teri muskaan meri taakat ch,  
+      aur tera saath meri duniya 🌍<br><br>
+      Main wada karun chhu —  
+      har sukh-dukh ma,  
+      har mod ma,  
+      main hamesha tera saath nibhaunlu 🤍<br><br>
+      Tu meri ch, aur main hamesha tera rahunlu 💖
+    </p>
+  `;
+}
+</script>
+
+</body>
+</html>
